@@ -3,3 +3,5 @@
 [Reference](http://stackoverflow.com/questions/7475449/webdriver-classname-with-space-using-java)
 
 * Selenium 2.53 is not compatible with firefox 47.To run the tests on the firefox we need to download Marionette/GeckoDriver.
+
+*Unable to identify the My account element on home page using link text or partial link text.
